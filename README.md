@@ -29,6 +29,15 @@ Verified source on the block explorers:
 - BNB Smart Chain: [factory](https://bscscan.com/address/0xF470C701B0338069Bc9E84352f7C44Ee9d207e0e#code), [implementation](https://bscscan.com/address/0x8dCe63A0C1342f9ccaF8127164D78f2ace755FBd#code)
 - Avalanche C-Chain: [factory](https://snowtrace.io/address/0xF470C701B0338069Bc9E84352f7C44Ee9d207e0e/contract/43114/code), [implementation](https://snowtrace.io/address/0x8dCe63A0C1342f9ccaF8127164D78f2ace755FBd/contract/43114/code)
 
+The same source is verified on [Sourcify](https://sourcify.dev/), the open source verification repository:
+
+- Base: [factory](https://repo.sourcify.dev/8453/0xF470C701B0338069Bc9E84352f7C44Ee9d207e0e), [implementation](https://repo.sourcify.dev/8453/0x8dCe63A0C1342f9ccaF8127164D78f2ace755FBd)
+- Arbitrum One: [factory](https://repo.sourcify.dev/42161/0xF470C701B0338069Bc9E84352f7C44Ee9d207e0e), [implementation](https://repo.sourcify.dev/42161/0x8dCe63A0C1342f9ccaF8127164D78f2ace755FBd)
+- OP Mainnet: [factory](https://repo.sourcify.dev/10/0xF470C701B0338069Bc9E84352f7C44Ee9d207e0e), [implementation](https://repo.sourcify.dev/10/0x8dCe63A0C1342f9ccaF8127164D78f2ace755FBd)
+- Polygon PoS: [factory](https://repo.sourcify.dev/137/0xF470C701B0338069Bc9E84352f7C44Ee9d207e0e), [implementation](https://repo.sourcify.dev/137/0x8dCe63A0C1342f9ccaF8127164D78f2ace755FBd)
+- BNB Smart Chain: [factory](https://repo.sourcify.dev/56/0xF470C701B0338069Bc9E84352f7C44Ee9d207e0e), [implementation](https://repo.sourcify.dev/56/0x8dCe63A0C1342f9ccaF8127164D78f2ace755FBd)
+- Avalanche C-Chain: [factory](https://repo.sourcify.dev/43114/0xF470C701B0338069Bc9E84352f7C44Ee9d207e0e), [implementation](https://repo.sourcify.dev/43114/0x8dCe63A0C1342f9ccaF8127164D78f2ace755FBd)
+
 Do not send funds to the factory or the implementation address: there is no admin, so nobody can recover them.
 
 ## Build and test
